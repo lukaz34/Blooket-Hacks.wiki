@@ -1,6 +1,6 @@
 How to use Blooket-Hacks!
 EDUCATIONAL PURPOSES ONLY, I AM NOT RESPONSIBLE FOR ANYTHING DONE WITH THIS SCRIPT!
-
+This will not work with the "Hack.txt" file! You will nee to contact me to get the working file!
 
 For skids/script-kiddies/newbies:
 The "CTRL" key is the same as the "Control" key.
